@@ -1,6 +1,6 @@
 $HOME/.config/rofi/theme.rasi
 /* Mission Accomplished: last two hex digits are opacity (B3 = 70%, E6 = 90%, CC = 80%).
-   No blur: disabled per-user in ~/.config/hypr/config/windowrules.lua (themes cannot set layer rules). */
+   No blur: turned off in hypr.theme. */
 * {
     main-bg:            #0A0A0AB3;
     main-fg:            #C8C8C8E6;

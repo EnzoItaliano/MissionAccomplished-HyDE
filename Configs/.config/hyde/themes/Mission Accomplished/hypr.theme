@@ -7,7 +7,7 @@ $COLOR_SCHEME = prefer-dark
 $CURSOR_THEME = Bibata-Modern-Classic
 $CURSOR_SIZE = 20
 
-# Mission Accomplished: matte black, soft corners, frosted glass, no glow.
+# Mission Accomplished: matte black, soft corners, clear glass, no glow.
 # One crimson border marks the window you're on; everything else stays dark.
 general {
     gaps_in = 4
@@ -24,13 +24,9 @@ decoration {
     active_opacity = 1.0
     inactive_opacity = 0.92
 
-    # Only see-through windows (kitty, inactive windows) are blurred
+    # No blur anywhere: see-through windows (kitty, rofi, Kvantum apps) show the wallpaper sharp
     blur {
-        enabled = true
-        size = 6
-        passes = 3
-        new_optimizations = true
-        xray = false
+        enabled = false
     }
 
     shadow {
