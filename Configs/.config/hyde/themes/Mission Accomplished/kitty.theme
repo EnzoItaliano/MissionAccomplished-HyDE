@@ -1,5 +1,5 @@
 $HOME/.config/kitty/theme.conf|killall -SIGUSR1 kitty
-# Mission Accomplished: clear matte-black glass, crimson accent, muted field colors.
+# Mission Accomplished: smoked matte-black glass, crimson accent, muted field colors.
 
 background_opacity      0.60
 
