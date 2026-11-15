@@ -1,0 +1,51 @@
+$HOME/.config/kitty/theme.conf|killall -SIGUSR1 kitty
+# Mission Accomplished: matte black glass, crimson accent, muted field colors.
+
+background_opacity      0.60
+
+foreground              #D4D4D4
+background              #0A0A0A
+selection_foreground    #EEE6E8
+selection_background    #52131F
+cursor                  #B52540
+cursor_text_color       #EEE6E8
+url_color               #C93A55
+
+active_tab_foreground     #EEE6E8
+active_tab_background     #9E1B32
+inactive_tab_foreground   #8A8A8A
+inactive_tab_background   #141414
+active_border_color       #B52540
+inactive_border_color     #1F1F1F
+
+# black / bright black (bright black is used for comments and hints, so it must stay visible)
+color0      #1A1A1A
+color8      #4A4A4A
+
+# red (crimson)
+color1      #B52540
+color9      #E0465F
+
+# green (olive drab)
+color2      #6B7F4E
+color10     #8A9E6A
+
+# yellow (brass / khaki)
+color3      #B8A26A
+color11     #D1BD85
+
+# blue (steel)
+color4      #5E7A8C
+color12     #7E9AAC
+
+# magenta (muted wine)
+color5      #8E4A6E
+color13     #AE6A8E
+
+# cyan (muted teal)
+color6      #5E8A86
+color14     #7EAAA6
+
+# white
+color7      #B8B8B8
+color15     #E6E6E6

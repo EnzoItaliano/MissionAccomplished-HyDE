@@ -1,5 +1,5 @@
 cwd := `pwd`
-theme := "MyTheme"
+theme := "Mission Accomplished"
 
 init:
     #!/usr/bin/env bash
@@ -9,11 +9,15 @@ init:
     mkdir -p "refs"
 install:
     #!/usr/bin/env bash
-    rm -rf ~/.config/hyde/themes/{{theme}}
+    rm -rf ~/.config/hyde/themes/"{{theme}}"
     env FORCE_THEME_UPDATE=true Hyde theme import "{{theme}}" "{{cwd}}" || hydectl theme import --name "{{theme}}" --url "{{cwd}}" || ~/HyDE/Scripts/themepatcher.sh "{{theme}}" "{{cwd}}"
     # BUG: sometimes when imported locally, Configs folder is not copied over
-    mkdir -p ~/.config/hyde/themes/{{theme}}
-    cp -r Configs/.config/hyde/themes/{{theme}}/. ~/.config/hyde/themes/{{theme}}/.
+    mkdir -p ~/.config/hyde/themes/"{{theme}}"
+    cp -r "Configs/.config/hyde/themes/{{theme}}/." ~/.config/hyde/themes/"{{theme}}"/.
+apply:
+    #!/usr/bin/env bash
+    just install
+    hydectl theme set "{{theme}}"
 copy-theme:
     #!/usr/bin/env bash
     just reset
@@ -23,7 +27,7 @@ copy-theme:
         echo "No theme selected"
         exit 1
     fi
-    cp -r ~/.config/hyde/themes/"$selected_theme"/. {{cwd}}/Configs/.config/hyde/themes/{{theme}}/.
+    cp -r ~/.config/hyde/themes/"$selected_theme"/. "{{cwd}}/Configs/.config/hyde/themes/{{theme}}/."
     echo "Note this did not copy Source/arcs, this will have to be done manually"
 gen-dcol:
     #!/usr/bin/env bash
@@ -69,13 +73,13 @@ gen-all:
     just gen-kitty
 set-wall:
     #!/usr/bin/env bash
-    selected_wallpaper=$(ls {{cwd}}/Configs/.config/hyde/themes/{{theme}}/wallpapers | fzf)
+    selected_wallpaper=$(ls "{{cwd}}/Configs/.config/hyde/themes/{{theme}}/wallpapers" | fzf)
     if [ -z "$selected_wallpaper" ]; then
         echo "No wallpaper selected"
         exit 1
     fi
-    rm -f {{cwd}}/Configs/.config/hyde/themes/{{theme}}/wall.set
-    ln -s {{cwd}}/Configs/.config/hyde/themes/{{theme}}/wallpapers/"$selected_wallpaper" {{cwd}}/Configs/.config/hyde/themes/{{theme}}/wall.set
+    rm -f "{{cwd}}/Configs/.config/hyde/themes/{{theme}}/wall.set"
+    ln -s "wallpapers/$selected_wallpaper" "{{cwd}}/Configs/.config/hyde/themes/{{theme}}/wall.set"
 reset:
     #!/usr/bin/env bash
     read -p "Are you sure you want to reset the theme structure? This will delete all your current theme files. (y/n): " confirm
