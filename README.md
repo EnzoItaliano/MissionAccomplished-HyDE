@@ -2,12 +2,12 @@
 
 Dark military theme for [HyDE](https://github.com/HyDE-Project/HyDE): matte black, smoked glass, and a crimson accent used sparingly.
 
-<!-- TODO: add screenshots to screenshots/ (1 = full desktop, 2 = kitty, 3 = rofi) -->
-![Desktop](screenshots/1.png)
+![Desktop](screenshots/1.webp)
 
 | | |
 |---|---|
-| ![Terminal](screenshots/2.png) | ![Launcher](screenshots/3.png) |
+| ![Kitty with fastfetch, btop and the rofi launcher](screenshots/2.webp) | ![Neovim and Dolphin](screenshots/3.webp) |
+| ![Theme picker](screenshots/4.webp) | ![Logout menu](screenshots/5.webp) |
 
 ## Install
 
