@@ -47,6 +47,12 @@ Then select **Mission Accomplished** from the theme picker (`Meta + Shift + T`).
   curl -o ~/.config/btop/themes/mission-accomplished.theme https://raw.githubusercontent.com/EnzoItaliano/MissionAccomplished-HyDE/main/extras/btop/mission-accomplished.theme
   ```
   Then in btop's options (`Esc` → Options) set the color theme to `mission-accomplished` and turn off *theme background* so kitty's transparency shows through.
+- **Neovim theme (optional, for [NvChad](https://nvchad.com)).** Add it by hand too:
+  ```sh
+  mkdir -p ~/.config/nvim/lua/themes
+  curl -o ~/.config/nvim/lua/themes/mission-accomplished.lua https://raw.githubusercontent.com/EnzoItaliano/MissionAccomplished-HyDE/main/extras/nvim/mission-accomplished.lua
+  ```
+  Then in `~/.config/nvim/lua/chadrc.lua` set `theme = "mission-accomplished"` and `transparency = true` inside `M.base46`, and restart Neovim.
 
 ## Credits
 
